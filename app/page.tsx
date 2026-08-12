@@ -2,7 +2,7 @@ import Image from "next/image";
 import { ContactForm } from "./components/ContactForm";
 import { Footer } from "./components/Footer";
 import { MobileNav } from "./components/MobileNav";
-import { PlatformIcons } from "./components/PlatformIcon";
+import { Testimonials } from "./components/Testimonials";
 
 const services = [
   ["01", "Brand identity & graphic design", "From a distinctive logo to a complete visual system identity guides, stationery, packaging, brochures, infographics, menus and campaign creative.", "/services/brand-identity"],
@@ -28,12 +28,6 @@ const whyPoints = [
   ["Fast, reliable delivery", "Strict milestone management and clear communication ensure your projects launch on schedule."],
   ["A long-term creative partner", "We stay in your corner as an extended team to help your brand evolve and scale continuously."],
 ];
-
-const testimonials = [
-  ["Fantastic experience with Wellonik Design Studio. The logo was perfect quick, professional and highly skilled.", "Ava Cameron", "Founder, TechVentures", "/assets/ava.jpg"],
-  ["Great as always. I’ve already completed several orders always friendly and happy to do it again.", "Auerswald", "Managing Director, E-Com Brands", "/assets/auerswald.jpg"],
-  ["Absolutely thrilled with the design. They followed the brief perfectly and were responsive to every edit.", "Nurdit", "Head of Growth, Creative Labs", "/assets/nurdit.png"],
-] as const;
 
 const workItems = [
   ["/assets/Social Media Campaign.png", "Social media campaign", "Creative direction"],
@@ -277,32 +271,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="testimonials section-pad">
-        <p className="section-label light">06 — Client voices</p>
-        <h2>Trusted to make the <em>difference.</em></h2>
-        <div className="quote-grid">
-          {testimonials.map(([quote, name, role, avatar]) => (
-            <figure key={name}>
-              <div style={{ display: "flex", gap: "4px", marginBottom: "12px" }} aria-label="5 stars rating">
-                {[...Array(5)].map((_, i) => (
-                  <svg key={i} xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 23 22" fill="none">
-                    <path d="M22.5237 13.4953C22.3405 14.0574 21.8544 14.4661 21.2687 14.5514L15.3357 15.4135L12.6846 20.7703C12.1597 21.8294 10.4247 21.8294 9.8998 20.7703L7.24868 15.4135L1.32977 14.5514C0.745745 14.4661 0.259651 14.056 0.0764127 13.4936C-0.106826 12.933 0.0454362 12.3163 0.469339 11.9033L4.76222 7.71913L3.74952 1.8157C3.65016 1.23334 3.88939 0.643124 4.36762 0.295233C4.84752 -0.0509892 5.48278 -0.0962658 6.00461 0.178711L11.2916 2.9666L16.5941 0.178711C16.8209 0.0590935 17.0694 0 17.3163 0C17.3163 0 17.9592 0.101032 18.2311 0.294992C18.7095 0.644552 18.9485 1.23311 18.8492 1.81547L17.8381 7.71889L22.131 11.9031C22.5549 12.3149 22.7069 12.933 22.5237 13.4953Z" fill="#FFC514"/>
-                  </svg>
-                ))}
-              </div>
-              <blockquote>“{quote}”</blockquote>
-              <figcaption>
-                <Image unoptimized src={avatar} width={52} height={52} alt={name}/>
-                <span>
-                  <strong>{name}</strong>
-                  <small>{role}</small>
-                </span>
-                <PlatformIcons />
-              </figcaption>
-            </figure>
-          ))}
-        </div>
-      </section>
+      <Testimonials />
 
       <section className="contact section-pad" id="contact">
         <p className="section-label">07 — Let’s talk</p>

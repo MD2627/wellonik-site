@@ -54,6 +54,8 @@ export function Footer() {
         <a href="/#services">Services</a>
         <a href="/#work">Portfolio</a>
         <a href="/#contact">Contact</a>
+        <a href="/faq">FAQ</a>
+        <a href="/privacy-policy">Privacy Policy</a>
         <a href="https://www.behance.net/wellonikdesign2021" target="_blank" rel="noreferrer">Behance</a>
       </div>
       <div className="footer-bottom">
