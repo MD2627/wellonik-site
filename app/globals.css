@@ -744,7 +744,7 @@ p {
   gap: 2px;
   min-width: 0;
 }
- 
+
 .quote-grid strong {
   font-size: 15px;
   line-height: 1.2;
@@ -1041,6 +1041,213 @@ footer > p {
   line-height: 1.65;
   margin: 0 0 16px;
   max-width: 640px;
+}
+/* ==========================================================================
+   WEB DESIGN HERO BANNER
+   ========================================================================== */
+
+.web-banner-hero {
+  background: #ffffff;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+}
+
+.web-banner-container {
+  margin: 0 auto;
+  padding: 50px 50px 70px 50px;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 36px;
+  min-height: calc(100vh - 120px);
+}
+section.web-banner-hero.seo-banner .web-banner-container {
+  padding: 0 0 0 50px;
+  min-height: auto;
+}
+.web-banner-col-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  z-index: 2;
+}
+
+.web-banner-headline {
+  margin: 0 0 24px 0;
+  font-family: inherit;
+  font-size: clamp(42px, 4.5vw, 90px);
+  font-weight: 900;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  color: #000;
+  text-transform: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.web-banner-headline span {
+  display: block;
+  letter-spacing: -7%;
+}
+
+.web-banner-subtext {
+  font-family: inherit;
+  font-size: clamp(15px, 1.1vw, 20px);
+  font-weight: 500;
+  line-height: 1.6;
+  color: #000000;
+  margin: 0 0 32px 0;
+  max-width: 592px;
+  letter-spacing: 0;
+}
+
+.web-banner-cta-wrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.web-banner-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--yellow);
+  color: #000000;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  padding: 15px 32px;
+  border-radius: 9999px;
+  text-decoration: none;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+  user-select: none;
+}
+
+.web-banner-button:hover {
+  transform: translateY(-2px);
+}
+
+.web-banner-button:active {
+  transform: translateY(0);
+}
+
+.web-banner-arrow {
+  font-size: 18px;
+  line-height: 1;
+  font-weight: 900;
+  transition: transform 0.25s ease;
+  display: inline-block;
+}
+
+.web-banner-col-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+}
+
+.web-banner-laptop-frame {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.4s ease;
+}
+
+.web-banner-laptop-frame:hover {
+  transform: translateY(-4px);
+}
+
+.web-banner-laptop-img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Responsive styles */
+@media screen and (max-width: 1100px) {
+  .web-banner-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    padding: 40px 3vw 60px 4vw;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .web-banner-container {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 36px 24px 50px 24px;
+    min-height: auto;
+  }
+  section.web-banner-hero.seo-banner .web-banner-container {
+    padding: 40px 30px;
+    min-height: auto;
+  }
+
+  .web-banner-col-left {
+    align-items: flex-start;
+    text-align: left;
+  }
+  .web-banner-headline span {
+    display: block;
+    letter-spacing: -1px;
+  }
+
+  .web-banner-subtext {
+    max-width: 100%;
+    margin-bottom: 28px;
+  }
+
+  .web-banner-laptop-frame {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .web-banner-container {
+    padding: 24px 16px 40px 16px;
+    gap: 28px;
+  }
+  section.web-banner-hero.seo-banner .web-banner-container {
+    padding: 20px 15px;
+    min-height: auto;
+  }
+
+  .web-banner-headline {
+    font-size: clamp(34px, 8.5vw, 44px);
+    line-height: 1.05;
+    margin-bottom: 18px;
+  }
+
+  .web-banner-subtext {
+    font-size: 15px;
+    line-height: 1.55;
+    margin-bottom: 24px;
+  }
+
+  .web-banner-button {
+    width: 100%;
+    max-width: 280px;
+    padding: 14px 24px;
+    font-size: 15px;
+    justify-content: center;
+  }
+
+  .web-banner-laptop-frame {
+    max-width: 100%;
+  }
 }
 
 .legal-updated {
@@ -2165,7 +2372,7 @@ footer > p {
     padding: 8px 14px;
     letter-spacing: 0;
     font-weight: 700;
-    gap: 20px; 
+    gap: 20px;
   }
   .work > .button {
     margin: 50px auto 0;
@@ -2199,7 +2406,7 @@ footer > p {
   .site-header img {
     width: 170px;
   }
- 
+
   .site-header nav,
   .header-cta {
     display: none;
@@ -2231,13 +2438,13 @@ footer > p {
       opacity 0.3s ease;
   }
   .legal-page.section-pad {
-      grid-template-columns: 1fr;
-      gap: 20px;
-      padding-left: 15px;
-      padding-right: 15px;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding-left: 15px;
+    padding-right: 15px;
   }
   .legal-intro {
-      margin-bottom: 0;
+    margin-bottom: 0;
   }
   .menu-button.is-open span:first-child {
     transform: translateY(4.5px) rotate(45deg);
@@ -2454,21 +2661,21 @@ footer > p {
     justify-content: center;
   }
   footer > img {
-      grid-column: 1 / -1;
-      margin: 0 auto;
+    grid-column: 1 / -1;
+    margin: 0 auto;
   }
   footer > p {
-      width: 100%;
-      grid-column: 1 / -1;
-      text-align: center;
+    width: 100%;
+    grid-column: 1 / -1;
+    text-align: center;
   }
   .footer-bottom {
-      flex-direction: column;
-      gap: 10px;
-      justify-content: center;
-      text-align: center;
-      margin-top: 10px;
-      padding-top: 20px;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    text-align: center;
+    margin-top: 10px;
+    padding-top: 20px;
   }
   .service-hero {
     grid-template-columns: 1fr;
@@ -2605,7 +2812,7 @@ footer > p {
     margin-bottom: 15px;
   }
   .work-grid figcaption span {
-      text-align: right;
+    text-align: right;
   }
   .work-grid {
     gap: 20px;
@@ -2615,7 +2822,7 @@ footer > p {
     overflow-x: auto;
   }
   .work-grid figure {
-      min-width: 80%;
+    min-width: 80%;
   }
   .work-grid figure.offset {
     transform: none;
@@ -2732,16 +2939,16 @@ footer > p {
     margin: 0;
   }
   .legal-page.section-pad .legal-intro h1 {
-      font-size: clamp(40px, 7vw, 70px);
-      line-height: 1;
-      margin: 0 0 20px;
+    font-size: clamp(40px, 7vw, 70px);
+    line-height: 1;
+    margin: 0 0 20px;
   }
   .contact-form .button {
     grid-column: 1;
   }
   .faq-list span {
-      font-size: 18px;
-      line-height: 1.3;
+    font-size: 18px;
+    line-height: 1.3;
   }
   .footer-links {
     gap: 10px 20px;
