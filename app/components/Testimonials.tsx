@@ -3,7 +3,6 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import { CountryFlag, type CountryCode } from "./CountryFlag";
-import { PlatformIcons } from "./PlatformIcon";
 
 type Review = {
   quote: string;
@@ -205,7 +204,7 @@ export function Testimonials() {
                   <small>{review.country}</small>
                 </span>
               </figcaption>
-              <PlatformIcons />
+              <p className="review-trust">Trusted by Clients Worldwide</p>
             </div>
           </figure>
         ))}
