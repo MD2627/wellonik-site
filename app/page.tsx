@@ -132,6 +132,7 @@ export default function Home() {
           <a href="#services">Services</a>
           <a href="#process">Process</a>
           <a href="#work">Work</a>
+          <a href="#case-study">Case Studies</a>
           <a href="#about">About</a>
         </nav>
         <a className="button header-cta" href="#contact">
@@ -773,8 +774,38 @@ export default function Home() {
         </a>
       </section>
 
+      <section className="case-study-home section-pad" id="case-study">
+        <p className="section-label">04 — Case study</p>
+        <div className="case-study-home-grid">
+          <div>
+            <h2>
+              A brand that <em>fits.</em>
+            </h2>
+            <p>
+              Logo redesign for The One Design — a compact, warm identity for a
+              premium interior studio.
+            </p>
+            <a className="button outline" href="/case-studies/the-one-design">
+              Read the full case study <span>↗</span>
+            </a>
+          </div>
+          <a className="case-study-feature" href="/case-studies/the-one-design">
+            <Image
+              unoptimized
+              src="/assets/case-study/before-after.jpg"
+              width={1920}
+              height={1080}
+              alt="The One Design logo before and after"
+            />
+            <span>
+              The One Design <small>Logo redesign</small>
+            </span>
+          </a>
+        </div>
+      </section>
+
       <section className="process section-pad" id="process">
-        <p className="section-label light">04 — Our process</p>
+        <p className="section-label light">05 — Our process</p>
         <div className="section-intro">
           <h2>
             How we bring your <em>vision to life.</em>
@@ -796,7 +827,7 @@ export default function Home() {
       </section>
 
       <section className="why section-pad">
-        <p className="section-label">05 — Why Wellonik</p>
+        <p className="section-label">06 — Why Wellonik</p>
         <div className="why-grid">
           <h2>
             Global standard.
@@ -818,7 +849,7 @@ export default function Home() {
       <Testimonials />
 
       <section className="contact section-pad" id="contact">
-        <p className="section-label">07 — Let’s talk</p>
+        <p className="section-label">08 — Let’s talk</p>
         <div className="contact-grid">
           <div>
             <h2>
