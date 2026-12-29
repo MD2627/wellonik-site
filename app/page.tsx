@@ -114,6 +114,23 @@ const workItems = [
   ["/assets/Seo.jpg", "SEO", "Marketing Design"],
 ];
 
+const caseStudies = [
+  {
+    href: "/case-studies/the-one-design",
+    image: "/assets/case-study/before-after.jpg",
+    client: "The One Design",
+    service: "Logo redesign",
+    summary: "A compact, warm identity for a premium interior studio.",
+  },
+  {
+    href: "/case-studies/know-health",
+    image: "/assets/case-study/know-health/before-after.jpg",
+    client: "Know Health",
+    service: "Logo redesign",
+    summary: "A clearer, lighter identity for a diet clinic in Ahmedabad.",
+  },
+];
+
 export default function Home() {
   return (
     <main>
@@ -775,32 +792,30 @@ export default function Home() {
       </section>
 
       <section className="case-study-home section-pad" id="case-study">
-        <p className="section-label">04 — Case study</p>
+        <p className="section-label">04 — Case studies</p>
+        <h2>
+          Brands we&rsquo;ve <em>transformed.</em>
+        </h2>
         <div className="case-study-home-grid">
-          <div>
-            <h2>
-              A brand that <em>fits.</em>
-            </h2>
-            <p>
-              Logo redesign for The One Design — a compact, warm identity for a
-              premium interior studio.
-            </p>
-            <a className="button outline" href="/case-studies/the-one-design">
-              Read the full case study <span>↗</span>
+          {caseStudies.map((study) => (
+            <a className="case-study-feature" href={study.href} key={study.href}>
+              <Image
+                unoptimized
+                src={study.image}
+                width={1920}
+                height={1080}
+                alt={`${study.client} logo before and after`}
+              />
+              <div className="case-study-feature-body">
+                <small>{study.service}</small>
+                <h3>{study.client}</h3>
+                <p>{study.summary}</p>
+                <span>
+                  Read case study <b aria-hidden="true">↗</b>
+                </span>
+              </div>
             </a>
-          </div>
-          <a className="case-study-feature" href="/case-studies/the-one-design">
-            <Image
-              unoptimized
-              src="/assets/case-study/before-after.jpg"
-              width={1920}
-              height={1080}
-              alt="The One Design logo before and after"
-            />
-            <span>
-              The One Design <small>Logo redesign</small>
-            </span>
-          </a>
+          ))}
         </div>
       </section>
 

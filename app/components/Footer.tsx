@@ -53,7 +53,7 @@ export function Footer() {
       <div className="footer-links">
         <a href="/#services">Services</a>
         <a href="/#work">Portfolio</a>
-        <a href="/case-studies/the-one-design">Case Study</a>
+        <a href="/#case-study">Case Studies</a>
         <a href="/#contact">Contact</a>
         <a href="/faq">FAQ</a>
         <a href="/privacy-policy">Privacy Policy</a>
