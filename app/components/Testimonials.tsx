@@ -186,7 +186,7 @@ export function Testimonials() {
 
   return (
     <section className="testimonials section-pad">
-      <p className="section-label light">06 — Client voices</p>
+      <p className="section-label light">07 — Client voices</p>
       <h2>Trusted to make the <em>difference.</em></h2>
       <div className="quote-grid">
         {visibleReviews.map((review) => (

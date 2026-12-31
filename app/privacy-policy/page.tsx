@@ -19,6 +19,7 @@ export default function PrivacyPolicyPage() {
           <a href="/#services">Services</a>
           <a href="/#process">Process</a>
           <a href="/#work">Work</a>
+          <a href="/#case-study">Case Studies</a>
           <a href="/#about">About</a>
         </nav>
         <a className="button header-cta" href="/#contact">Start a project <span>↗</span></a>
